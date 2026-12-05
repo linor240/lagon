@@ -122,7 +122,8 @@
     name: 'Lagon', tag: 'EUW', tier: 18, tierName: 'Diamond 1', rr: 47, lastChange: 18, elo: 1547, leaderboard: null, needed: 0,
     peak: { tier: 21, tierName: 'Ascendant 1', rr: 12, season: 'e9a2' }, wins: 3, losses: 1, draws: 0, todayRR: 34 },
     lastMatch: { matchId: 'demo', map: 'Ascent', agent: 'Jett', agentIcon: '../img/agent-jett.png', won: true, draw: false,
-      roundsWon: 13, roundsLost: 9, kills: 21, deaths: 14, assists: 5, score: 5390, acs: 245, hs: 27 } };
+      roundsWon: 13, roundsLost: 9, kills: 21, deaths: 14, assists: 5, score: 5390, acs: 245, hs: 27,
+      legs: 4, adr: 158, firstDeaths: 7, firstBloods: 5, abilities: 41, teamDamage: 0 } };
 
   // notes tab: a few made-up notes around today
   const dayOff = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
